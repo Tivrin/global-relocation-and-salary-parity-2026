@@ -1,0 +1,20 @@
+{
+  "title": "Global Relocation & Salary Parity Dataset (2026)",
+  "id": "tivrin/global-relocation-and-salary-parity-2026",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "Purchasing-power-adjusted tech, AI & finance salaries, 1BR rent, and effective tax rates across 36 global hubs",
+  "description": "Open CC-BY-4.0 dataset comparing cost-of-living indices (NYC=100), 1BR city-center rent, baseline living costs, effective tax rates, and mid-career Software, AI/ML, and Finance salary medians across 36 global career hubs. Synced with https://tivrin.com/tools/relocation-compare.",
+  "keywords": [
+    "economics",
+    "salaries",
+    "cost-of-living",
+    "relocation",
+    "labor-market",
+    "technology",
+    "finance"
+  ]
+}

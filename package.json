@@ -1,0 +1,39 @@
+{
+  "name": "@tivrin/global-relocation-and-salary-parity-2026",
+  "version": "1.0.0",
+  "description": "Open CC-BY-4.0 dataset & zero-dependency Node CLI comparing purchasing-power-adjusted tech, AI, and finance salaries across 36 global hubs.",
+  "type": "module",
+  "main": "lib/parity.mjs",
+  "bin": {
+    "tivrin-relocation-parity": "bin/relocation-parity.mjs"
+  },
+  "scripts": {
+    "start": "node bin/relocation-parity.mjs --help",
+    "compare": "node bin/relocation-parity.mjs compare",
+    "rank": "node bin/relocation-parity.mjs rank",
+    "list": "node bin/relocation-parity.mjs list",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "relocation",
+    "salary-parity",
+    "cost-of-living",
+    "purchasing-power",
+    "tech-salaries",
+    "ai-salaries",
+    "finance-salaries",
+    "open-data",
+    "dataset",
+    "tivrin"
+  ],
+  "homepage": "https://tivrin.com/tools/relocation-compare",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tivrin/global-relocation-and-salary-parity-2026.git"
+  },
+  "license": "CC-BY-4.0"
+}
