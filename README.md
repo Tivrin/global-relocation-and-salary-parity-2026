@@ -12,7 +12,7 @@
 
 **Open CC-BY-4.0 dataset and zero-dependency Node.js CLI comparing purchasing-power-adjusted Tech, AI/ML, and Finance salaries, 1BR city-center housing, and effective tax rates across 36 global career hubs.**
 
-Maintained by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ direct employers**) in exact 1:1 schema parity with the live interactive [**Relocation & Salary Parity Calculator**](https://tivrin.com/tools/relocation-compare) and [**Global Offer Compare**](https://tivrin.com/tools/offer-compare).
+Maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) in exact 1:1 schema parity with the live interactive [**Relocation & Salary Parity Calculator**](https://tivrin.com/tools/relocation-compare) and [**Global Offer Compare**](https://tivrin.com/tools/offer-compare).
 
 <p>
   <a href="https://github.com/Tivrin/global-relocation-and-salary-parity-2026/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/global-relocation-and-salary-parity-2026/ci.yml?label=CI%20Validation&style=for-the-badge" alt="CI Status" /></a>
@@ -148,7 +148,7 @@ print(df.sort_values("annual_savings_usd", ascending=False)[
 ## Built by Tivrin
 
 - **Interactive Calculators:** [Relocation & Salary Parity](https://tivrin.com/tools/relocation-compare) · [Global Offer Compare](https://tivrin.com/tools/offer-compare) · [Salary Hike Calculator](https://tivrin.com/tools/salary-hike) · [Notice Period Buyout](https://tivrin.com/tools/notice-period)
-- **Apply in 1 Click Everywhere:** [AI Job Copilot Extension (Chrome, Edge, Firefox & Opera)](https://tivrin.com/extension)
-- **Live Open Data & AI Ecosystem:** [Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026) · [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) · [OpenAPI 3.1 Spec](https://tivrin.com/openapi.json) · [Developer Portal](https://tivrin.github.io/)
+- **Apply in 1 Click Everywhere:** [AI Job Copilot Extension (Chrome, Edge, Firefox & Opera)](https://tivrin.com/extension) · [Download Desktop & Mobile Apps](https://tivrin.com/download)
+- **Live Open Data & AI Ecosystem:** [2026 Hiring Pulse Report](https://tivrin.com/reports/hiring-pulse-2026) · [Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026) · [Public Zero-Auth MCP](https://tivrin.com/mcp/public) · [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) · [OpenAPI 3.1 Spec](https://tivrin.com/openapi.json) · [Developer Portal](https://tivrin.github.io/)
 
 Dataset licensed under **CC-BY-4.0** · CLI & code licensed under **MIT** © 2026 [Tivrin](https://tivrin.com)
