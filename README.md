@@ -12,7 +12,7 @@
 
 **Open CC-BY-4.0 dataset and zero-dependency Node.js CLI comparing purchasing-power-adjusted Tech, AI/ML, and Finance salaries, 1BR city-center housing, and effective tax rates across 36 global career hubs.**
 
-Maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**) in exact 1:1 schema parity with the live interactive [**Relocation & Salary Parity Calculator**](https://tivrin.com/tools/relocation-compare) and [**Global Offer Compare**](https://tivrin.com/tools/offer-compare).
+Maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**) in exact 1:1 schema parity with the live interactive [**Relocation & Salary Parity Calculator**](https://tivrin.com/tools/relocation-compare) and [**Global Offer Compare**](https://tivrin.com/tools/offer-compare).
 
 <p>
   <a href="https://github.com/Tivrin/global-relocation-and-salary-parity-2026/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/global-relocation-and-salary-parity-2026/ci.yml?label=CI%20Validation&style=for-the-badge" alt="CI Status" /></a>
@@ -152,3 +152,12 @@ print(df.sort_values("annual_savings_usd", ascending=False)[
 - **Live Open Data & AI Ecosystem:** [2026 Hiring Pulse Report](https://tivrin.com/reports/hiring-pulse-2026) · [Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026) · [Public Zero-Auth MCP](https://tivrin.com/mcp/public) · [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) · [OpenAPI 3.1 Spec](https://tivrin.com/openapi.json) · [Developer Portal](https://tivrin.github.io/)
 
 Dataset licensed under **CC-BY-4.0** · CLI & code licensed under **MIT** © 2026 [Tivrin](https://tivrin.com)
+
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **ATS Resume vs JD Match:** [tivrin.com/tools/jd-match](https://tivrin.com/tools/jd-match)
+- **ATS Resume Score:** [tivrin.com/tools/resume-score](https://tivrin.com/tools/resume-score)
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** [Connector Docs](https://tivrin.com/connector) (`npx -y github:Tivrin/tivrin-mcp-server` or `https://tivrin.com/mcp/public`)
